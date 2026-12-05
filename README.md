@@ -3,7 +3,7 @@
 The SBL Greek New Testament (SBLGNT), is a new, critically edited edition of the Greek New Testament.
 It is freely available in electronic form, to be useful to students, teachers, translators, and scholars in a wide variety of settings and contexts.
 
-For more information, [see About](About.md) and [the SBLGNT website](https://sblgnt.com).
+For more information, [see About](About.md).
 
 ## Version History
 
